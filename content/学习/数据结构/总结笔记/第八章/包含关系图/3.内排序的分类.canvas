@@ -1,0 +1,23 @@
+{
+	"nodes":[
+		{"id":"08a2acb4f468448b","type":"text","text":"3.内排序的分类","x":-256,"y":-165,"width":250,"height":60},
+		{"id":"ae9fb62210b36176","type":"text","text":"[[1.基本概念]]","x":-256,"y":-300,"width":250,"height":60},
+		{"id":"b9ef02727aba3ffd","type":"text","text":"基于比较的排序","x":180,"y":-300,"width":250,"height":60},
+		{"id":"0277e9cd42ebc4fe","type":"text","text":"不基于比较的排序","x":180,"y":-40,"width":250,"height":60},
+		{"id":"0299e5e8452b8e79","type":"text","text":"选择排序","x":720,"y":-240,"width":250,"height":60},
+		{"id":"c8678dd5d88af673","type":"text","text":"插入排序","x":720,"y":-480,"width":250,"height":60},
+		{"id":"b2c14f455d61a0ce","type":"text","text":"交换排序","x":720,"y":-360,"width":250,"height":60},
+		{"id":"f0a3d47eb46fb42c","type":"text","text":"并归排序","x":720,"y":-120,"width":250,"height":60},
+		{"id":"45272ad0032cd538","x":680,"y":-40,"width":250,"height":60,"type":"text","text":"基数排序"}
+	],
+	"edges":[
+		{"id":"90c7b0b910deebae","fromNode":"ae9fb62210b36176","fromSide":"bottom","toNode":"08a2acb4f468448b","toSide":"top"},
+		{"id":"fc6b919a00e9bd88","fromNode":"08a2acb4f468448b","fromSide":"right","toNode":"b9ef02727aba3ffd","toSide":"left"},
+		{"id":"4e3d80e9c4a287ac","fromNode":"08a2acb4f468448b","fromSide":"right","toNode":"0277e9cd42ebc4fe","toSide":"left"},
+		{"id":"d7a211a7f8c1634e","fromNode":"b9ef02727aba3ffd","fromSide":"right","toNode":"c8678dd5d88af673","toSide":"left"},
+		{"id":"5727f3f0f5fe1429","fromNode":"b9ef02727aba3ffd","fromSide":"right","toNode":"0299e5e8452b8e79","toSide":"left"},
+		{"id":"529fdac074e2b6f2","fromNode":"b9ef02727aba3ffd","fromSide":"right","toNode":"f0a3d47eb46fb42c","toSide":"left"},
+		{"id":"eb7f1408a59812fc","fromNode":"b9ef02727aba3ffd","fromSide":"right","toNode":"b2c14f455d61a0ce","toSide":"left"},
+		{"id":"31992a20142b48a0","fromNode":"0277e9cd42ebc4fe","fromSide":"right","toNode":"45272ad0032cd538","toSide":"left"}
+	]
+}

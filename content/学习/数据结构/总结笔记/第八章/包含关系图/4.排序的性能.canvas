@@ -1,0 +1,17 @@
+{
+	"nodes":[
+		{"id":"abbb40160459207d","x":-163,"y":20,"width":250,"height":60,"type":"text","text":"4.排序的性能\n"},
+		{"id":"a131295c66bc42d5","x":-163,"y":-120,"width":250,"height":60,"type":"text","text":"[[1.基本概念]]\n"},
+		{"id":"c777d17952b0182c","x":180,"y":-60,"width":250,"height":60,"type":"text","text":"时间"},
+		{"id":"e794f29363c6f753","x":180,"y":100,"width":250,"height":60,"type":"text","text":"空间\n"},
+		{"id":"c5aef796cff4c00d","x":520,"y":-120,"width":250,"height":60,"type":"text","text":"比较"},
+		{"id":"65d1b48d71b847b2","x":520,"y":-10,"width":250,"height":60,"type":"text","text":"移动"}
+	],
+	"edges":[
+		{"id":"24a82a3100a0f26b","fromNode":"a131295c66bc42d5","fromSide":"bottom","toNode":"abbb40160459207d","toSide":"top"},
+		{"id":"94aa1fb1299fb841","fromNode":"abbb40160459207d","fromSide":"right","toNode":"c777d17952b0182c","toSide":"left"},
+		{"id":"a5e2c782633e60f6","fromNode":"abbb40160459207d","fromSide":"right","toNode":"e794f29363c6f753","toSide":"left"},
+		{"id":"e7bb741185c2a2ea","fromNode":"c777d17952b0182c","fromSide":"right","toNode":"c5aef796cff4c00d","toSide":"left"},
+		{"id":"362c4c6924df156a","fromNode":"c777d17952b0182c","fromSide":"right","toNode":"65d1b48d71b847b2","toSide":"left"}
+	]
+}
